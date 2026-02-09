@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador de Países</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <main class="main">
+    <div class="form-container">
+      <h1 class="title">Buscador de países</h1>
+      <form onsubmit="event.preventDefault()">
+        <input id="search" type="text" placeholder="Escribe un país..." autocomplete="off">
+      </form>
+    </div>
+
+    <div class="container" id="results-container"></div>
+    
+    <div class="loader" style="display: none;">Cargando...</div>
+  </main>
+<script src="index.js"></script>
+</body>
+</html>
